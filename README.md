@@ -1,2 +1,14 @@
-# website-ui-redesign
-Redesign of an existing website UI to improve usability, visual hierarchy, and responsive design using modern UI/UX principles.
+# Website UI Redesign
+
+## 📌 Project Overview
+Redesigned an existing website to improve usability and visual hierarchy.
+
+## 🎯 Features
+- Heuristic evaluation
+- Mood board & style guide
+- High-fidelity mockups
+- Responsive design
+
+## 🛠 Tools Used
+- Figma
+- Microsoft Word
